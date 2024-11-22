@@ -1,24 +1,33 @@
 ## Casos de prueba
-Id | Funcionalidad | Caso de Prueba | Descripción del Caso | Estrategia | Responsable |
-|----- |--------|-------|-------|--------|---------
-| P001 | Inicio de sesión | Inicio de sesión inválido| Validar el manejo de credenciales incorrectas al intentar iniciar sesión | | |
-| P002 | Inicio de sesión | Inicio de sesión válido | Verificar que el usuario pueda iniciar sesión con credenciales válidas | | |
-| P003 | Inicio de sesión | Cerrar la sesión | Verificar que el usuario se pueda salir de forma segura de la aplicación | | |
-| P004 | Gestión de Post | Creación de nuevo post | Probar que el usuario pueda crear un nuevo post en la plataforma | | |
-| P005 | Gestión de Post | Edición de un post existente | Validar que un post creado se pueda editar correctamente | | |
-| P006 | Gestión de Post | Eliminación de un post existente | Comprobar que el usuario pueda borrar un post existente | | |
-| P007 | Gestión de Post | Guardar post como borrador | Verificar que el usuario pueda guardar un post como borrador | | |
-| P008 | Gestión de Post | Cambiar estado de borrador a publicado | Verificar que eel usuario pueda publicar un post que estaba en estado borrador| | |
-| P009 | Gestión de Post | Previsualización de un post | validar que el post se pueda ver desde la previsualización | | |
-| P010 | Gestión de Post | Programación de publicación | Probar que el usuario pueda programar un post en una fecha y hora especifica | | |
-| P011 | Gestión de Tags | Creación de tags | Validar que el usuario pueda crear un tag nuevo en el sistema | | |
-| P012 | Gestión de Tags | Modificación de tags | Probar que el usuario pueda modificar un tag creado | | |
-| P013 | Gestión de Tags | Eliminación de tags | Probar que el usuario pueda eliminar un tag creado | | |
-| P014 | Gestión de Páginas | Creación de páginas | Validar que el usuario pueda crear una página nueva en el sistema | | |
-| P015 | Gestión de Páginas | Modificación de páginas | Probar que el usuario pueda modificar una página creada | | |
-| P016 | Gestión de Páginas | Eliminación de páginas | Probar que el usuario pueda eliminar una página creada | | |
-| P017 | Gestión de Miembros | Creación de miembros | Validar que el usuario pueda crear un página nuevo en el sistema | | |
-| P018 | Gestión de Miembros | Modificación de miembros | Probar que el usuario pueda modificar un miembro creado | | |
-| P019 | Gestión de Miembros | Eliminación de miembros | Probar que el usuario pueda eliminar un miembro creado | | |
-| P020 | Sitio | Ver sitio | Probar que el usuario pueda visitar el sitio desde el dashboard de administrador |  | |
+
+## Estrategias de generación de datos
+
+# Escenario aleatorio
+
+La estrategia utilizada para estos escenarios es la generación de datos aleatorios utilizando la biblioteca Faker.js. Al ser aleatorios los datos permite tener datos diferentes para cada ejecución de las pruebas, aumentando la cobertura y la probabilidad de encontrar errores.
+
+# Casos de Prueba
+
+| Id | Funcionalidad | Caso de Prueba | Descripción del Caso | Estrategia | Responsable |
+|---|---------------|----------------|---------------------|------------|-------------|
+| E0001 | Gestión de Posts | Crear post con título aleatorio | Validar la creación de un post con título y descripción aleatorios | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0002 | Gestión de Posts | Validar límite de caracteres en título | Verificar el manejo de errores cuando el título excede 255 caracteres | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0003 | Gestión de Posts | Crear post con caracteres especiales | Validar la creación de posts con caracteres especiales en el título | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0004 | Gestión de Posts | Crear y editar post | Comprobar la funcionalidad de edición de posts publicados | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0005 | Gestión de Posts | Programar publicación de post | Verificar la programación de publicación de posts | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0006 | Gestión de Posts | Crear post como borrador | Validar la creación de posts en estado borrador | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0007 | Gestión de Posts | Crear post con título corto | Verificar la creación de posts con títulos de una sola palabra | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0008 | Gestión de Posts | Crear post con título numérico | Comprobar la creación de posts con títulos numéricos | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0009 | Gestión de Posts | Crear y eliminar post | Validar el proceso de eliminación de posts | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0010 | Gestión de Posts | Crear post con título en otro idioma | Verificar el manejo de caracteres en diferentes idiomas | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0011 | Gestión de Posts | Verificar historial de cambios | Comprobar la funcionalidad de historial de posts | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0012 | Gestión de Posts | Verificar preview de post | Validar la vista previa antes de publicar | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0013 | Gestión de Posts | Despublicar post | Comprobar el proceso de despublicación de posts | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0014 | Gestión de Páginas | Crear página con título y descripción aleatoria | Validar la creación de una página utilizando datos aleatorios | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0015 | Gestión de Páginas | Crear página con título HTML | Verificar el manejo de contenido HTML en el título | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0016 | Gestión de Páginas | Crear página y programar publicación | Comprobar la funcionalidad de programación de publicación | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0017 | Gestión de Páginas | Crear página con contenido extenso | Validar la creación de páginas con contenido largo | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0018 | Gestión de Páginas | Validar límite de caracteres en título | Verificar el manejo de errores con títulos extensos | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0019 | Gestión de Páginas | Despublicar página | Comprobar el proceso de despublicación de páginas | Datos aleatorios (Faker.js) | Paula Sandoval |
+| E0020 | Gestión de Páginas | Crear página como borrador | Validar la creación de páginas en estado borrador | Datos aleatorios (Faker.js) | Paula Sandoval |
 
