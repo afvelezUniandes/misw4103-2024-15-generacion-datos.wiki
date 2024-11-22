@@ -1,6 +1,6 @@
 # Estrategias de generación de datos
 
-## Escenarios de Prueba con Datos A-priori
+## Escenarios de prueba con datos a-priori
 
 La estrategia utilizada para estos escenarios es el uso de datos a-priori almacenados en un archivo JSON (posts-data.json). Este enfoque permite tener un conjunto predefinido de datos de prueba consistentes y controlados para cada escenario.
 
