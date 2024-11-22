@@ -1,5 +1,5 @@
 ## Casos de prueba
-Id | Funcionalidad | Caso de Prueba | Descripción del Caso | Técnica | Responsable |
+Id | Funcionalidad | Caso de Prueba | Descripción del Caso | Estrategia | Responsable |
 |----- |--------|-------|-------|--------|---------
 | P001 | Inicio de sesión | Inicio de sesión inválido| Validar el manejo de credenciales incorrectas al intentar iniciar sesión | | |
 | P002 | Inicio de sesión | Inicio de sesión válido | Verificar que el usuario pueda iniciar sesión con credenciales válidas | | |
