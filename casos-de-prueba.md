@@ -1,5 +1,3 @@
-## Casos de prueba
-
 ## Estrategias de generación de datos
 
 # Escenario aleatorio
