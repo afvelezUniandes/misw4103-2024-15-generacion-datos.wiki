@@ -14,10 +14,10 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E008 | Gestión de Posts | Crear post y agregar autor secundario | Validar que se pueda añadir un autor secundario
 | E009 | Gestión de Posts | Crear post y agregar HTML| Validar que permita agregar elementos HTML al contenido
 | E010 | Gestión de Posts | Crear post y agregar markdown| Validar que permita agregar elementos markdown al contenido
-| E011 | Gestión de Páginas | |
-| E012 | Gestión de Páginas | |
-| E013 | Gestión de Páginas | |
-| E014 | Gestión de Páginas | |
+| E011 | Gestión de Páginas | Crear página con título y descripción| Validar la creación de una página con título y contenido básico
+| E012 | Gestión de Páginas | Crear página y programar su publicación| Validar la programación de publicación para una fecha específica
+| E013 | Gestión de Páginas | Crear página debe mostrar mensaje si no he guardado | Validar que muestre mensaje de validación en caso de que se navegue a otra página sin que se haya guardado los cambios
+| E014 | Gestión de Páginas | Des-publicar una página publicada | Validar que el sistema des-publique la página
 | E015 | Gestión de Páginas | |
 | E016 | Gestión de Páginas | |
 | E017 | Gestión de Páginas | |
