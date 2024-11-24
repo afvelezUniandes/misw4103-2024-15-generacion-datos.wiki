@@ -64,4 +64,8 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E024 | Gestión de Páginas | Validar límite de caracteres en título | Verificar el manejo de errores con títulos extensos | Datos aleatorios | 
 | E025 | Gestión de Páginas | Despublicar página | Comprobar el proceso de despublicación de páginas | Datos aleatorios | 
 | E026 | Gestión de Páginas | Crear página como borrador | Validar la creación de páginas en estado borrador | Datos aleatorios | 
+| E027 | Gestión de Posts |  |  | | 
+| E028 | Gestión de Posts |  |  | | 
+| E029 | Gestión de Posts |  |  | | 
+| E030 | Gestión de Posts |  |  | | 
 
