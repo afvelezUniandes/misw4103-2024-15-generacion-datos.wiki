@@ -57,15 +57,16 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E017 | Gestión de Posts |  |  | | 
 | E018 | Gestión de Posts |  |  | | 
 | E019 | Gestión de Posts |  |  | | 
-| E020 | Gestión de Páginas | Crear página con título y descripción aleatoria | Validar la creación de una página utilizando datos aleatorios | Datos aleatorios | 
-| E021 | Gestión de Páginas | Crear página con título HTML | Verificar el manejo de contenido HTML en el título | Datos aleatorios |
-| E022 | Gestión de Páginas | Crear página y programar publicación | Comprobar la funcionalidad de programación de publicación | Datos aleatorios | 
-| E023 | Gestión de Páginas | Crear página con contenido extenso | Validar la creación de páginas con contenido largo | Datos aleatorios | 
-| E024 | Gestión de Páginas | Validar límite de caracteres en título | Verificar el manejo de errores con títulos extensos | Datos aleatorios | 
-| E025 | Gestión de Páginas | Despublicar página | Comprobar el proceso de despublicación de páginas | Datos aleatorios | 
-| E026 | Gestión de Páginas | Crear página como borrador | Validar la creación de páginas en estado borrador | Datos aleatorios | 
-| E027 | Gestión de Posts |  |  | | 
+| E020 | Gestión de Posts |  |  | | 
+| E021 | Gestión de Páginas | Crear página con título y descripción aleatoria | Validar la creación de una página utilizando datos aleatorios | Datos aleatorios | 
+| E022 | Gestión de Páginas | Crear página con título HTML | Verificar el manejo de contenido HTML en el título | Datos aleatorios |
+| E023 | Gestión de Páginas | Crear página y programar publicación | Comprobar la funcionalidad de programación de publicación | Datos aleatorios | 
+| E024 | Gestión de Páginas | Crear página con contenido extenso | Validar la creación de páginas con contenido largo | Datos aleatorios | 
+| E025 | Gestión de Páginas | Validar límite de caracteres en título | Verificar el manejo de errores con títulos extensos | Datos aleatorios | 
+| E026 | Gestión de Páginas | Despublicar página | Comprobar el proceso de despublicación de páginas | Datos aleatorios | 
+| E027 | Gestión de Páginas | Crear página como borrador | Validar la creación de páginas en estado borrador | Datos aleatorios | 
 | E028 | Gestión de Posts |  |  | | 
 | E029 | Gestión de Posts |  |  | | 
 | E030 | Gestión de Posts |  |  | | 
+
 
