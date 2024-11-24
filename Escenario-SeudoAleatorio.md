@@ -32,5 +32,5 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E026 | Gestión de Miembros | Editar un miembro con email erroneo | validar que el sistema no permita modificar el miembro si el correo esta errado
 | E027 | Gestión de Miembros | Eliminar un miembro | Validar que el sistma elimine correctamente un miembro creado
 | E028 | Gestión de Miembros | Crear Miembro con el newsletter desactivado | validar que se pueda crear correctamente el miembro si se desactiva el newsletter
-| E029 | Gestión de Miembros | 
-| E030 | Gestión de Miembros | 
+| E029 | Gestión de Miembros | Crear link de autenticacion | validar que se pueda generar un link para autenticarse como ese usuario
+| E030 | Gestión de Miembros | Debe desloguearse de todos los lugares | validar que el sistema permita desloguar un usuario de forma remota
