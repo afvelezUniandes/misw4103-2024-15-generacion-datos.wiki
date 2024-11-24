@@ -22,5 +22,5 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E016 | Gestión de Páginas | Crear página y agregar etiqueta | Validar que al crear la página se puedan agregar etiquetas
 | E017 | Gestión de Páginas | Crear página y asignar url | Validar que al crear la página se le pueda asignar una url diferente
 | E018 | Gestión de Páginas | Crear página y asignar un autor | Validar que al crear la página se pueda añadir un autor secundario
-| E019 | Gestión de Páginas | |
-| E020 | Gestión de Páginas | |
+| E019 | Gestión de Páginas | Crear página y agregar HTML | Validar que permita agregar elementos HTML al contenido
+| E020 | Gestión de Páginas | Crear página y agregar markdown | validar que permita agregar elementos markdown al contenido
