@@ -18,9 +18,9 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E012 | Gestión de Páginas | Crear página y programar su publicación| Validar la programación de publicación para una fecha específica
 | E013 | Gestión de Páginas | Crear página debe mostrar mensaje si no he guardado | Validar que muestre mensaje de validación en caso de que se navegue a otra página sin que se haya guardado los cambios
 | E014 | Gestión de Páginas | Des-publicar una página publicada | Validar que el sistema des-publique la página
-| E015 | Gestión de Páginas | |
-| E016 | Gestión de Páginas | |
-| E017 | Gestión de Páginas | |
-| E018 | Gestión de Páginas | |
+| E015 | Gestión de Páginas | Crear página como borrador y verificar su estado | Validar que el sistema permita guardar una página como borrador
+| E016 | Gestión de Páginas | Crear página y agregar etiqueta | Validar que al crear la página se puedan agregar etiquetas
+| E017 | Gestión de Páginas | Crear página y asignar url | Validar que al crear la página se le pueda asignar una url diferente
+| E018 | Gestión de Páginas | Crear página y asignar un autor | Validar que al crear la página se pueda añadir un autor secundario
 | E019 | Gestión de Páginas | |
 | E020 | Gestión de Páginas | |
