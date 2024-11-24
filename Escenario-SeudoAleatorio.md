@@ -24,3 +24,13 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E018 | Gestión de Páginas | Crear página y asignar un autor | Validar que al crear la página se pueda añadir un autor secundario
 | E019 | Gestión de Páginas | Crear página y agregar HTML | Validar que permita agregar elementos HTML al contenido
 | E020 | Gestión de Páginas | Crear página y agregar markdown | validar que permita agregar elementos markdown al contenido
+| E021 | Gestión de Miembros | Crear nuevo miembro con usuario e email| validar que permita la creación de nuevos miembros
+| E022 | Gestión de Miembros | Crear nuevo miembro solo con email | validar que se permita la creación de un nuevo miembro solo con el email
+| E023 | Gestión de Miembros | Crear nuevo miembro solo con nombre | el sistema no debe permitir la creación del nuevo miembro solo con el nombre
+| E024 | Gestión de Miembros | Crear un nuevo miembro con email erroneo | validar que el sistema no permita crear el nuevo miembro
+| E025 | Gestión de Miembros | Editar un miembro | Validar que el sistema permita editar el nombre de un miembro creado 
+| E026 | Gestión de Miembros | Editar un miembro con email erroneo | validar que el sistema no permita modificar el miembro si el correo esta errado
+| E027 | Gestión de Miembros | Eliminar un miembro | Validar que el sistma elimine correctamente un miembro creado
+| E028 | Gestión de Miembros | 
+| E029 | Gestión de Miembros | 
+| E030 | Gestión de Miembros | 
