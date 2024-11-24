@@ -14,18 +14,13 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E008 | Gestión de Posts | Crear post y agregar autor secundario | Validar que se pueda añadir un autor secundario
 | E009 | Gestión de Posts | Crear post y agregar HTML| Validar que permita agregar elementos HTML al contenido
 | E010 | Gestión de Posts | Crear post y agregar markdown| Validar que permita agregar elementos markdown al contenido
-| E016 | | | | |
-| E017 | | | | |
-| E018 | | | | |
-| E019 | | | | |
-| E020 | | | | |
-| E021 | | | | |
-| E022 | | | | |
-| E023 | | | | |
-| E024 | | | | |
-| E025 | | | | |
-| E026 | | | | |
-| E027 | | | | |
-| E028 | | | | |
-| E029 | | | | |
-| E030 | | | | |
+| E011 | Gestión de Páginas | |
+| E012 | Gestión de Páginas | |
+| E013 | Gestión de Páginas | |
+| E014 | Gestión de Páginas | |
+| E015 | Gestión de Páginas | |
+| E016 | Gestión de Páginas | |
+| E017 | Gestión de Páginas | |
+| E018 | Gestión de Páginas | |
+| E019 | Gestión de Páginas | |
+| E020 | Gestión de Páginas | |
