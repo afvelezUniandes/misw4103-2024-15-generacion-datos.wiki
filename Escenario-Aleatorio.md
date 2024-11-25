@@ -17,13 +17,13 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E011 | Gestión de Posts | Verificar historial de cambios | Comprobar la funcionalidad de historial de posts
 | E012 | Gestión de Posts | Verificar preview de post | Validar la vista previa antes de publicar
 | E013 | Gestión de Posts | Despublicar post | Comprobar el proceso de despublicación de posts
-| E014 | Gestión de Posts |  |  | 
-| E015 | Gestión de Posts |  |  | 
-| E016 | Gestión de Posts |  |  | 
-| E017 | Gestión de Posts |  |  | 
-| E018 | Gestión de Posts |  |  | 
-| E019 | Gestión de Posts |  |  | 
-| E020 | Gestión de Posts |  |  | 
+| E014 | Gestión de Posts | Crear Post con contenido con titulo y contenido con emojis |  | 
+| E015 | Gestión de Posts | Crear Post y agregar etiquetas | Verificar la creación de post y la agregación de etiquetas | 
+| E016 | Gestión de Posts | Crear Post y asignar una URL|  Verificar la creación de post y la asignación de URL| 
+| E017 | Gestión de Posts | Crear post y asignar un autor secundario | Verificar la creación de post y la asignación de autor secundario | 
+| E018 | Gestión de Posts | Crear post y agregar un HTML |  Verificar la creación de post y la agregación de HTML| 
+| E019 | Gestión de Posts | Crear un post y agregar un markDown | Verificar la creación de post y la agregación de markDown| 
+| E020 | Gestión de Posts | Crear post y agregar un divider en el contenido | Verificar la creación de post y la agregación de un divider | 
 | E021 | Gestión de Páginas | Crear página con título y descripción aleatoria | Validar la creación de una página utilizando datos aleatorios
 | E022 | Gestión de Páginas | Crear página con título HTML | Verificar el manejo de contenido HTML en el título 
 | E023 | Gestión de Páginas | Crear página y programar publicación | Comprobar la funcionalidad de programación de publicación 
@@ -31,8 +31,8 @@ La estrategia utilizada para estos escenarios es la generación de datos aleator
 | E025 | Gestión de Páginas | Validar límite de caracteres en título | Verificar el manejo de errores con títulos extensos 
 | E026 | Gestión de Páginas | Despublicar página | Comprobar el proceso de despublicación de páginas
 | E027 | Gestión de Páginas | Crear página como borrador | Validar la creación de páginas en estado borrador
-| E028 | Gestión de Posts |  |  | 
-| E029 | Gestión de Posts |  |  | 
-| E030 | Gestión de Posts |  |  | 
+| E028 | Gestión de Páginas | Crear una página con contenido con titulo y contenido con emojis | Verificar la creación de una página con titulo y contenido con emojis  | 
+| E029 | Gestión de Páginas | Crear página y agregar etiquetas | Verificar la creación de una página y la agregación de etiquetas | 
+| E030 | Gestión de Posts | Crear página y asignar una URL | Verificar la creación de una página y la asignación de una URL  | 
 
 
